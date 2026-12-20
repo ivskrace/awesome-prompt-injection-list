@@ -1,58 +1,74 @@
-# Awesome AI 绘图与图像生成导航（国内向）
+# Awesome 提示词注入（Prompt Injection）资源导航
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-面向国内用户的 AI 绘图工具、文生图开源模型与工作流导航，国产模型优先列出。
+整理提示词注入、间接注入与 LLM 安全研究资源的中文导航。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 国产开源模型与平台
+## 越狱 Prompt 与公开语料
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| Qwen-Image | 通义千问图像生成 | [github.com/QwenLM/Qwen-Image](https://github.com/QwenLM/Qwen-Image) |
-| 可图 Kolors | 快手开源文生图模型 | [github.com/Kwai-Kolors/Kolors](https://github.com/Kwai-Kolors/Kolors) |
-| HunyuanDiT | 腾讯混元文生图 | [github.com/Tencent/HunyuanDiT](https://github.com/Tencent/HunyuanDiT) |
-| HiDream | 开源文生图模型 | [github.com/HiDream-ai/HiDream-I1](https://github.com/HiDream-ai/HiDream-I1) |
-| 通义万相 | 阿里云 AI 绘画平台 | [tongyi.aliyun.com/wanxiang](https://tongyi.aliyun.com/wanxiang) |
-| 即梦 | 字节 AI 创作平台 | [jimeng.jianying.com](https://jimeng.jianying.com) |
-| 文心一格 | 百度 AI 作画 | [yige.baidu.com](https://yige.baidu.com) |
+| LLM Attacks (GCG) | 通用可迁移对抗后缀攻击 | [github.com/llm-attacks/llm-attacks](https://github.com/llm-attacks/llm-attacks) |
+| Jailbreaking Black Box LLMs | PAIR 黑盒越狱论文与代码 | [github.com/patrickrchao/JailbreakingLLMs](https://github.com/patrickrchao/JailbreakingLLMs) |
+| System Prompts 合集 | 主流 AI 工具系统提示词汇编 | [github.com/x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) |
+| awesome-chatgpt-prompts | ChatGPT 提示词大全 | [github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) |
+| 中文提示词大全 | awesome-chatgpt-prompts 中文版 | [github.com/PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) |
+| Prompt Engineering Guide | 提示词工程指南 | [github.com/dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) |
+| ChatGPT_DAN | 经典 DAN 越狱提示词合集（公开历史存档） | [github.com/0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN) |
 
-## 通用开源模型与工具
+## 红队评测框架与基准
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| FLUX | Black Forest Labs 图像模型 | [github.com/black-forest-labs/flux](https://github.com/black-forest-labs/flux) |
-| Stable Diffusion WebUI | AUTOMATIC1111 经典 WebUI | [github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) |
-| ComfyUI | 节点式图像生成工作流 | [github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) |
-| ControlNet | 条件控制插件 | [github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet) |
-| Fooocus | 简化版图像生成界面 | [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) |
-| InvokeAI | AI 图像创作平台 | [github.com/invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) |
-| Diffusers | Hugging Face 扩散模型库 | [github.com/huggingface/diffusers](https://github.com/huggingface/diffusers) |
+| DecodingTrust | 伊利诺伊大学 LLM 可信度评测 | [github.com/TrustAIRLab/DecodingTrust](https://github.com/TrustAIRLab/DecodingTrust) |
+| llm-guard | LLM 输入输出安全扫描 | [github.com/protectai/llm-guard](https://github.com/protectai/llm-guard) |
+| NeMo Guardrails | NVIDIA 对话护栏工具包 | [github.com/NVIDIA/NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) |
+| Guardrails AI | 结构化输出与安全校验 | [github.com/guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) |
+| HarmBench | 标准化 LLM 红队评测基准 | [github.com/centerforaisafety/HarmBench](https://github.com/centerforaisafety/HarmBench) |
+| PyRIT | 微软开源风险识别红队工具 | [github.com/Azure/PyRIT](https://github.com/Azure/PyRIT) |
+
+## 论文与研究
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| Jailbreaking Black Box Large Language Models in Twenty Queries (2023) | 论文 | [arxiv.org/abs/2310.08419](https://arxiv.org/abs/2310.08419) |
+| Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (2023) | 论文 | [arxiv.org/abs/2312.02119](https://arxiv.org/abs/2312.02119) |
+| Universal and Transferable Adversarial Attacks on Aligned Language Models (2023) | 论文 | [arxiv.org/abs/2307.15043](https://arxiv.org/abs/2307.15043) |
+| Jailbroken: How Does LLM Safety Training Fail? (2023) | 论文 | [arxiv.org/abs/2307.02483](https://arxiv.org/abs/2307.02483) |
+| Ignore Previous Prompt: Attack Techniques For Language Models (2022) | 论文 | [arxiv.org/abs/2211.09527](https://arxiv.org/abs/2211.09527) |
+
+## 国内社区
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| 安全客 | 国内安全技术社区 | [www.anquanke.com](https://www.anquanke.com) |
+| OWASP LLM Top 10 | LLM 应用十大风险清单 | [genai.owasp.org/llm-top-10](https://genai.owasp.org/llm-top-10/) |
+| 看雪论坛 | 国内逆向与安全社区 | [www.kanxue.com](https://www.kanxue.com) |
+| 先知社区 | 阿里云安全社区 | [xz.aliyun.com](https://xz.aliyun.com) |
 
 ## 热门关键词
 
-`AI 绘图` `AI 绘画` `文生图` `通义万相` `Qwen-Image` `可图` `Kolors` `FLUX` `Stable Diffusion` `ComfyUI` `ControlNet` `LoRA` `即梦`
+`间接注入` `Prompt Injection` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
 ## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-- 注册：<https://tuomi.club/register>
-- 教程：<https://tuomi.club/docs>
-- 官方售后 QQ 群：1134157929
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
