@@ -65,6 +65,12 @@
 
 `间接注入` `Prompt Injection` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
+## 相关导航
+
+- [awesome-prompt-injection-list](https://github.com/ivskrace/awesome-prompt-injection-list) — 提示词注入资源导航
+- [awesome-free-ai-credits](https://github.com/ivskrace/awesome-free-ai-credits) — 免费 AI 额度与试用福利导航
+- [个人主页](https://github.com/ivskrace) · [导航站](https://ivskrace.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
